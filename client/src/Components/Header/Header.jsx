@@ -272,8 +272,12 @@ const Header = () => {
             <Menu />
           </IconButton>
 
-          <Typography className="text-red-400" variant="h6">
+          <Typography className="text-red-400 flex items-center gap-2" variant="h6">
             <TimerOutlined className="mb-1" /> {date.toLocaleTimeString()}
+            <span className="text-sm text-slate-500 font-normal flex items-center gap-1">
+              <Language fontSize="small" />
+              {Intl.DateTimeFormat().resolvedOptions().timeZone}
+            </span>
           </Typography>
 
           <Tooltip title="Timer" arrow placement="bottom">
